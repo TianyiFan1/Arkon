@@ -1,0 +1,14 @@
+诸神prompt.txt
+  h_83fd9725dbc091 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "10.30.1",
+  "base_commit_sha": "e5d3acf9ecb955a2e2f7839ad062fc04646ed910",
+  "prompts": {},
+  "humans": {
+    "h_83fd9725dbc091": {
+      "author": "TianyiFan30 <fan.tiany@northeastern.edu>"
+    }
+  }
+}
